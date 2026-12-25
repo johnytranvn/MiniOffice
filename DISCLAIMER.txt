@@ -1,0 +1,53 @@
+﻿MiniOffice - TUYÊN BỐ MỤC ĐÍCH VÀ MIỄN TRỪ TRÁCH NHIỆM
+=======================================================
+
+Copyright (C) 2026 Các tác giả MiniOffice
+
+1. Mục đích. MiniOffice là dự án thử nghiệm, học tập. Tác giả làm và chia sẻ miễn phí,
+   không nhằm mục đích thương mại, không bán và không kèm dịch vụ hỗ trợ.
+
+2. Không bảo hành. Phần mềm được cung cấp "nguyên trạng" (as is), không có bất kỳ bảo
+   đảm nào, dù nói rõ hay ngụ ý, kể cả về khả năng bán được, sự phù hợp cho một mục đích
+   cụ thể hay việc không có lỗi.
+
+3. Không chịu trách nhiệm. Bạn tự chịu rủi ro khi sử dụng. Trong phạm vi pháp luật cho
+   phép, tác giả không chịu trách nhiệm về mọi thiệt hại phát sinh từ việc dùng hoặc không
+   dùng được phần mềm, gồm cả mất hay hỏng dữ liệu, tài liệu sai lệch, gián đoạn công việc.
+   Hãy giữ bản sao của tài liệu quan trọng và kiểm tra lại kết quả trước khi dùng.
+
+4. Giấy phép. MiniOffice là phần mềm tự do theo GNU Affero General Public License phiên bản 3
+   (AGPL-3.0-only), xem tệp LICENSE. Mục 1 chỉ nói về mục đích của tác giả, không thêm điều
+   kiện nào vào giấy phép: bạn vẫn được dùng, sửa và chia sẻ theo đúng AGPLv3. Nếu có điểm
+   nào khác nhau thì tệp LICENSE được áp dụng (điều 15, 16 và 17 nói về bảo hành và trách nhiệm).
+
+5. Thương hiệu. MiniOffice không liên kết với, không được tài trợ hay xác nhận bởi Microsoft,
+   ONLYOFFICE, WPS Office, Nitro, Adobe hay The Document Foundation. Các tên đó thuộc về chủ
+   sở hữu tương ứng và chỉ được nhắc tới để mô tả định dạng tệp và khả năng tương thích.
+
+
+MiniOffice - STATEMENT OF PURPOSE AND DISCLAIMER
+================================================
+
+Copyright (C) 2026 The MiniOffice authors
+
+1. Purpose. MiniOffice is an experimental, educational project. Its authors make and share it
+   free of charge, for non-commercial purposes, without selling it or offering support.
+
+2. No warranty. The software is provided "as is", without warranty of any kind, express or
+   implied, including the implied warranties of merchantability, fitness for a particular
+   purpose and freedom from defects.
+
+3. No liability. You use it at your own risk. To the extent permitted by law, the authors are
+   not liable for any damages arising from the use of, or inability to use, the software,
+   including lost or damaged data, inaccurate documents and interrupted work. Keep copies of
+   important documents and check the results before relying on them.
+
+4. License. MiniOffice is free software under the GNU Affero General Public License version 3
+   (AGPL-3.0-only), see the LICENSE file. Section 1 only describes the authors' own purpose and
+   adds no condition to the license: you may use, change and share the program under the AGPLv3.
+   If anything here differs from LICENSE, LICENSE applies (sections 15, 16 and 17 cover warranty
+   and liability).
+
+5. Trademarks. MiniOffice is not affiliated with, sponsored or endorsed by Microsoft,
+   ONLYOFFICE, WPS Office, Nitro, Adobe or The Document Foundation. Those names belong to their
+   owners and are mentioned only to describe file formats and compatibility.

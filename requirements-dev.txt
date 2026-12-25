@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==9.2.0
+psutil==7.2.2        # RAM figures in benchmark mode only
+XlsxWriter==3.3.6    # regenerating the .xlsm test file
+pyinstaller==6.22.3  # build/build_exe.py (default backend)
+# nuitka            # optional: python build/build_exe.py --backend nuitka
