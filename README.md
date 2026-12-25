@@ -4,6 +4,8 @@
 > the authors are not liable for any damages arising from it, including data loss. Read [DISCLAIMER.txt](DISCLAIMER.txt).
 > Open source under the [GNU AGPLv3](LICENSE).
 
+![MiniOffice start page with cards for a new document, spreadsheet, presentation and PDF](docs/images/minioffice-home.png)
+
 A personal office suite that runs offline on 64-bit Windows 10/11.
 Written in Python 3.11 + PySide6 (Qt) + SQLite. Bilingual interface: **Tiếng Việt (Vietnamese) / English**. Inspired by the compactness of
 small office suites, but with its own interface, name and icons (it does not use the trademarks, logos or
